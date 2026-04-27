@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    background: #f5f5f5;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    background: #fff;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+nav h1 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.nav-btn {
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    background: #fff;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+#search {
+    display: block;
+    width: calc(100% - 40px);
+    margin: 12px 20px;
+    padding: 8px 16px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    font-size: 13px;
+    background: #fff;
+    outline: none;
+}
+
+#products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+    padding: 0 20px 20px;
+}
+
+.product-card {
+    background: #fff;
+    border: 1px solid #ebebeb;
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.product-card:hover {
+    margin: -10px;
+transition: 1s;
+    cursor: pointer;;
+
+}
+
+.thumbnail {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.title {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.price {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0F6E56;
+}
+
+.product-card button {
+    margin-top: auto;
+    padding: 6px;
+    border-radius: 20px;
+    border: none;
+    background: #1D9E75;
+    color: #fff;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background: #0F6E56;
+}
+
+/* زرار remove */
+.product-card .remove-btn,
+.product-card .remove-btn:hover {
+    background: #fff0f0;
+    color: #c0392b;
+    border: 1px solid #f5c6c6;
+}
+
+/* Total و الزراير في الكارت */
+#products h2 {
+    grid-column: 1 / -1;
+    font-size: 15px;
+    font-weight: 600;
+    padding-top: 8px;
+}
+
+/* continue shopping */
+.continue-btn {
+    grid-column: 1 / -1;
+    justify-self: start;
+    padding: 10px 24px;
+    border-radius: 20px;
+    border: 2px solid #1D9E75;
+    background: #fff;
+    color: #1D9E75;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.continue-btn:hover {
+    background: #1D9E75;
+    color: #fff;
+}
+
+/* clear cart */
+.clearcart-btn {
+    grid-column: 1 / -1;
+    justify-self: start;
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid #f5c6c6;
+    background: #fff0f0;
+    color: #c0392b;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.empty-msg {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px;
+    color: #888;
+    font-size: 15px;
+    font-weight: 400;
+}
